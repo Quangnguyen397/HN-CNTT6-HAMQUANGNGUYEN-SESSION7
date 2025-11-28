@@ -1,0 +1,27 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F2F1F5;
+}
+table {
+    border-spacing: 10px;
+}
+.card {
+    border: 1px solid #231651;
+    border-radius: 5px;
+    height: 150px;
+    text-align: center;
+    padding: 30px;
+    background-color: white;
+}
+.card h2 {
+    color: #BC2229;
+    margin-bottom: 10px;
+}
+.card p {
+    color: #231651;
+}

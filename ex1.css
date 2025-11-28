@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+div{
+    background-color: rgb(234, 234, 234);
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #EAEAEA;
+    width: 50%;
+    margin: 16px;
+    padding: 10px 0;
+    color:rgb(36, 23, 82);
+
+}
+h3{
+    width:600px;
+    font-size: 38px;    
+}
+table{
+    width: 600px;
+    margin-left: 10px;
+    font-size: 17px;
+    padding:10px;   
+}
+th, td{
+    padding: 5px;
+    text-align: left;
+}
+button{
+    margin-left: 10px;
+    padding: 8px 16px;
+    font-size: 16px;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.btn-1{
+    background-color: rgb(188, 34, 41);
+}
+.btn-2{
+    color:rgb(36, 23, 82);
+    border:1px solid rgb(36, 23, 82);
+}
